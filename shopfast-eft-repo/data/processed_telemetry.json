@@ -1,0 +1,19 @@
+{
+  "last_processed_utc": "2026-12-03T20:52:21.592864+00:00",
+  "source_backend": "local",
+  "total_events_processed": 1950,
+  "events_by_type": {
+    "recommendation_served": 1941,
+    "clickstream_interaction": 9
+  },
+  "top_categories": {
+    "Audio": 257,
+    "Smartphones": 216,
+    "Monitores": 261,
+    "Gaming": 249,
+    "Laptops": 251,
+    "Accesorios": 238,
+    "Redes": 233,
+    "Almacenamiento": 236
+  }
+}
